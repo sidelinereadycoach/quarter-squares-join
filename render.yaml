@@ -1,0 +1,21 @@
+# Free Render static site for the web join page. Files are prebuilt (scripts/deploy-web.sh).
+services:
+  - type: web
+    name: quarter-squares-join
+    runtime: static
+    branch: main
+    autoDeploy: true
+    buildCommand: echo "prebuilt"
+    staticPublishPath: ./
+    pullRequestPreviewsEnabled: false
+    headers:
+      - path: /.well-known/apple-app-site-association
+        name: Content-Type
+        value: application/json
+      - path: /.well-known/*
+        name: Cache-Control
+        value: public, max-age=300
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html

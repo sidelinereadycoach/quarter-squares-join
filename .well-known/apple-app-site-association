@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["W2JBR8XVU2.com.quartersquares.app"],
+        "components": [
+          { "/": "/join/*", "comment": "Board and invite join links" },
+          { "/": "/board/*", "comment": "Board links" }
+        ]
+      }
+    ]
+  }
+}
